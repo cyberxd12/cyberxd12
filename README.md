@@ -11,9 +11,9 @@ Busco uma vaga de **Desenvolvedor Back-end, estágio ou júnior**.
 <!-- PROJETOS:INICIO -->
 <a href="https://github.com/cyberxd12/gestyouAPP"><img width="100%" src="assets/cartao-1.svg" alt="gestyouAPP: projeto da materia de programação de aplicativos do curso de desenvolvimento de sistemas no senai"></a>
 <a href="https://github.com/cyberxd12/Conversor-QRP-to-PDF"><img width="100%" src="assets/cartao-2.svg" alt="Conversor-QRP-to-PDF: QRP to PDF"></a>
-<a href="https://github.com/cyberxd12/Analise-de-Consumo-de-Energia-Eletrica"><img width="100%" src="assets/cartao-3.svg" alt="Analise-de-Consumo-de-Energia-Eletrica: trabalho de graduação: sistema de analise de consumo eletrico por dia da semana feito em python + custonthink para interface"></a>
+<a href="https://github.com/cyberxd12/Analise-de-Consumo-de-Energia-Eletrica"><img width="100%" src="assets/cartao-3.svg" alt="Analise-de-Consumo-de-Energia-Eletrica: trabalho de graduação: sistema de analise de consumo eletrico por dia da semana feito em python + Adiciona tema animado de aeroporto ao README para interface"></a>
 <a href="https://github.com/cyberxd12/tcc-logica"><img width="100%" src="assets/cartao-4.svg" alt="tcc-logica: trabalho final da materia de logica de programação no senai"></a>
-<a href="https://github.com/cyberxd12/Match-de-Vagas-com-IA-Local"><img width="100%" src="assets/cartao-5.svg" alt="Match-de-Vagas-com-IA-Local: unifan"></a>
+<a href="https://github.com/cyberxd12/Match-de-Vagas-com-IA-Local"><img width="100%" src="assets/cartao-5.svg" alt="Match-de-Vagas-com-IA-Local: atividade de curso: unifan"></a>
 <!-- PROJETOS:FIM -->
 
 <h3><img width="100%" src="assets/placa-tecnologias.svg" alt="Tecnologias"></h3>
