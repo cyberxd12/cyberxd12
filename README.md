@@ -32,5 +32,3 @@ Busco uma vaga de **Desenvolvedor Back-end, estágio ou júnior**.
 </p>
 
 <img width="100%" src="assets/rodape.svg" alt="Avião decolando. Próximo destino: estágio ou vaga júnior em back-end.">
-
-<sub>As animações desta página são desenhadas por [scripts em Python](scripts) e atualizadas todo dia pelo [GitHub Actions](.github/workflows/atualizar-projetos.yml).</sub>
