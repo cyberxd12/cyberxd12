@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" role="img" aria-labelledby="t">
+<title id="t">Próximo destino: estágio ou vaga júnior em back-end</title>
+<style>
+text { font-family: "Segoe UI", system-ui, -apple-system, sans-serif }
+.aviao { animation: voo 9s infinite }
+.luz { animation: luz 1.8s infinite }
+@keyframes luz { 0%, 30%, 100% { opacity: .3 } 10% { opacity: 1 } }
+@keyframes voo {
+  0% { transform: translate(-160px, 0); animation-timing-function: cubic-bezier(.5, 0, .9, .7) }
+  50% { transform: translate(400px, 0); animation-timing-function: linear }
+  58% { transform: translate(500px, -12px) rotate(-11deg) }
+  85%, 100% { transform: translate(960px, -125px) rotate(-14deg) }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<clipPath id="c"><rect width="860" height="170" rx="10"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="860" height="170" fill="#17181A"/>
+<text x="32" y="46" fill="#F4F1E8" font-size="22" font-weight="600">Próximo destino: back-end</text>
+<text x="32" y="74" fill="#FFC72C" font-size="18">estágio ou vaga júnior</text>
+<rect y="134" width="860" height="36" fill="#26282B"/>
+<circle class="luz" style="animation-delay:0.00s" cx="20" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.08s" cx="61" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.16s" cx="102" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.24s" cx="143" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.32s" cx="184" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.40s" cx="225" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.48s" cx="266" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.56s" cx="307" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.64s" cx="348" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.72s" cx="389" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.80s" cx="430" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.88s" cx="471" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:0.96s" cx="512" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.04s" cx="553" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.12s" cx="594" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.20s" cx="635" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.28s" cx="676" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.36s" cx="717" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.44s" cx="758" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.52s" cx="799" cy="148" r="3" fill="#FFC72C"/><circle class="luz" style="animation-delay:1.60s" cx="840" cy="148" r="3" fill="#FFC72C"/>
+<g class="aviao"><g transform="translate(0 92)">
+<path d="M8 4L0-20h13l17 20h74c14 0 24 7 24 13s-10 11-24 11H34C20 24 12 16 8 4z" fill="#F4F1E8"/>
+<path d="M52 14h30L54 34H42z" fill="#FFC72C"/>
+<path d="M36 8h60" stroke="#17181A" stroke-width="4" stroke-dasharray="4 5"/>
+<path d="M108 5h9l5 5h-14z" fill="#17181A"/>
+<circle cx="46" cy="36" r="5" fill="#8B8D90"/><circle cx="106" cy="36" r="5" fill="#8B8D90"/>
+<path d="M46 24v10M106 22v12" stroke="#8B8D90" stroke-width="2"/>
+</g></g>
+</g>
+</svg>

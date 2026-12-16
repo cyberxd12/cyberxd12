@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 64" role="img" aria-labelledby="t">
+<title id="t">Contato</title>
+<style>
+text { font-family: "Segoe UI", system-ui, -apple-system, sans-serif }
+.seta { animation: seta 2.4s ease-in-out infinite }
+@keyframes seta { 0%, 60%, 100% { transform: none } 30% { transform: translateX(9px) } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="860" height="64" rx="8" fill="#17181A"/>
+<rect width="72" height="64" rx="8" fill="#FFC72C"/>
+<path class="seta" d="M18 32h26M33 20l12 12-12 12" fill="none" stroke="#111111" stroke-width="5"/>
+<text x="94" y="41" fill="#F4F1E8" font-size="26" font-weight="600">Contato</text>
+</svg>

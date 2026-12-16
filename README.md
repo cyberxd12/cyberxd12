@@ -1,45 +1,36 @@
-<h1 align="center">Olá, eu sou o Luiz Felipe 👋</h1>
+<img width="100%" src="assets/painel.svg" alt="Luiz Felipe, back-end e automação de processos. Painel de aeroporto animado que alterna entre os projetos recentes, com linguagem e data do último push, e um resumo sobre mim.">
+
+<h3><img width="100%" src="assets/placa-sobre.svg" alt="Sobre mim"></h3>
+
+Estudo **Análise e Desenvolvimento de Sistemas** no SENAI e **Engenharia de Software** na UNIFAN. Trabalho com back-end, integração de APIs REST, automação de processos corporativos e segurança de dados.
+
+Busco uma vaga de **Desenvolvedor Back-end, estágio ou júnior**.
+
+<h3><img width="100%" src="assets/placa-projetos.svg" alt="Projetos recentes"></h3>
+
+<!-- PROJETOS:INICIO -->
+<a href="https://github.com/cyberxd12/gestyouAPP"><img width="100%" src="assets/cartao-1.svg" alt="gestyouAPP: projeto da materia de programação de aplicativos do curso de desenvolvimento de sistemas no senai"></a>
+<a href="https://github.com/cyberxd12/Conversor-QRP-to-PDF"><img width="100%" src="assets/cartao-2.svg" alt="Conversor-QRP-to-PDF: QRP to PDF"></a>
+<a href="https://github.com/cyberxd12/Analise-de-Consumo-de-Energia-Eletrica"><img width="100%" src="assets/cartao-3.svg" alt="Analise-de-Consumo-de-Energia-Eletrica: trabalho de graduação: sistema de analise de consumo eletrico por dia da semana feito em python + custonthink para interface"></a>
+<a href="https://github.com/cyberxd12/tcc-logica"><img width="100%" src="assets/cartao-4.svg" alt="tcc-logica: trabalho final da materia de logica de programação no senai"></a>
+<a href="https://github.com/cyberxd12/Match-de-Vagas-com-IA-Local"><img width="100%" src="assets/cartao-5.svg" alt="Match-de-Vagas-com-IA-Local: unifan"></a>
+<!-- PROJETOS:FIM -->
+
+<h3><img width="100%" src="assets/placa-tecnologias.svg" alt="Tecnologias"></h3>
+
+<img width="100%" src="assets/esteira.svg" alt="Esteira de bagagens com as tecnologias listadas abaixo">
+
+- **Linguagens:** Python, Java, JavaScript, C, HTML e CSS
+- **Integração:** APIs REST, clientes HTTP com Requests, autenticação por token (OAuth)
+- **Automação de desktop:** PyAutoGUI e Mss
+
+<h3><img width="100%" src="assets/placa-contato.svg" alt="Contato"></h3>
 
 <p align="center">
-  <b>Desenvolvedor Back-end & Engenharia de Automação</b><br>
-  <img src="https://img.shields.io/badge/Status-Disponível%20para%20Estágio-brightgreen" alt="Status Disponível para Estágio">
+<a href="https://www.linkedin.com/in/luizfelipexe/"><img width="49%" src="assets/botao-linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:luizfelipe122724@gmail.com"><img width="49%" src="assets/botao-email.svg" alt="E-mail: luizfelipe122724@gmail.com"></a>
 </p>
 
----
+<img width="100%" src="assets/rodape.svg" alt="Avião decolando. Próximo destino: estágio ou vaga júnior em back-end.">
 
-## 💻 Sobre Mim
-
-Estudante de **Análise e Desenvolvimento de Sistemas (SENAI)** e **Engenharia de Software (UNIFAN)**. 
-Atualmente atuo com foco em desenvolvimento back-end, integração de APIs REST, automação de processos corporativos e segurança de dados, unindo a teoria acadêmica à resolução de problemas reais de infraestrutura e sistemas corporativos.
-
----
-
-## 🛠️ Tecnologias e Ferramentas
-
-* **Linguagens:** Python
-* **Arquitetura & Integração:** APIs REST, Clientes HTTP (`Requests`), Autenticação baseada em Tokens (OAuth).
-* **Automação & Desktop:** PyAutoGUI, Mss (Processamento de Interface e Capturas).
----
-### 📊 GitHub Stats
-<div align="center">
-  <img height="170em" src="https://github-readme-stats-zeta-sand-20.vercel.app/api?username=cyberxd12&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&bg_color=0D1117&title_color=A177FE&icon_color=A177FE&text_color=C9D1D9" alt="GitHub Stats"/>
-  <img height="170em" src="https://github-readme-stats-zeta-sand-20.vercel.app/api/top-langs/?username=cyberxd12&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A177FE&text_color=C9D1D9" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cyberxd12&theme=tokyonight&hide_border=true&background=0D1117&ring=A177FE&fire=A177FE&currStreakLabel=A177FE" alt="GitHub Streak"/>
-</div>
-
----
-
-## 🎯 Objetivo
-
-Busco oportunidades como **Desenvolvedor Back-end (Estágio ou Júnior)** onde eu possa aplicar conhecimentos em arquitetura de software, integração de sistemas, automação e boas práticas de desenvolvimento.
-
----
-
-## 📫 Contato
-
-* **Email:** [luizfelipe122724@gmail.com](mailto:luizfelipe122724@gmail.com)
-* **GitHub:** [github.com/cyberxd12](https://github.com/cyberxd12)
-* **LinkedIn:** [linkedin.com/in/luizfelipe](https://linkedin.com/in/luizfelipe)
+<sub>As animações desta página são desenhadas por [scripts em Python](scripts) e atualizadas todo dia pelo [GitHub Actions](.github/workflows/atualizar-projetos.yml).</sub>

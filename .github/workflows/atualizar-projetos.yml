@@ -1,0 +1,32 @@
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "0 9 * * *" # todo dia às 6h (horário de Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Atualizar painel e projetos
+        run: python3 scripts/atualizar_projetos.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Salvar alterações
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza painel e projetos"
+          git push
