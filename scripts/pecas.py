@@ -14,6 +14,17 @@ TECNOLOGIAS = [
     "APIs REST", "Requests", "OAuth", "PyAutoGUI", "Mss",
 ]
 
+# Projetos publicados: arquivo, nome, descrição e endereço exibido no cartão.
+# Os links clicáveis ficam no README.md.
+SITES = [
+    ("portfolio", "Portfólio", "Minha experiência, formação e projetos selecionados.",
+     "cyberxd12.github.io"),
+    ("noter", "NOTER", "Gestão de contas e planilhas, com relatórios em Excel e PDF. Tem modo demonstração.",
+     "noter-ashy-five.vercel.app"),
+    ("visions", "Visions", "Leitor de código de barras e QR Code que funciona no navegador.",
+     "vision-five-eta.vercel.app"),
+]
+
 
 def svg(largura, altura, titulo, estilo, corpo):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {largura} {altura}" role="img" aria-labelledby="t">
@@ -72,6 +83,29 @@ def cartao(repo, indice):
 <g fill="{PRETO}">{codigo_de_barras(repo["name"], 632, 58, 196, 54)}</g>
 <rect class="leitor" x="630" y="52" width="3" height="66" fill="#D7263D" opacity="0"/>"""
     return svg(860, 148, f"{repo['name']}: {repo['description']}", estilo, corpo)
+
+
+def cartao_site(nome, descricao, endereco, indice):
+    """Cartão de um projeto publicado, com a luz de "no ar" piscando."""
+    linhas = "".join(
+        f'<text x="32" y="{86 + i * 25}" fill="{CINZA}" font-size="18">{escape(linha)}</text>'
+        for i, linha in enumerate(textwrap.wrap(descricao, 62))
+    )
+    estilo = f""".onda {{ transform-box: fill-box; transform-origin: center; animation: onda 2.4s {indice * 0.4:.1f}s ease-out infinite }}
+.seta {{ animation: seta 2.4s {indice * 0.4:.1f}s ease-in-out infinite }}
+@keyframes onda {{ 0% {{ transform: scale(1); opacity: .8 }} 70%, 100% {{ transform: scale(3); opacity: 0 }} }}
+@keyframes seta {{ 0%, 60%, 100% {{ transform: none }} 30% {{ transform: translateX(8px) }} }}"""
+    corpo = f"""<rect width="860" height="136" rx="10" fill="{PAPEL}"/>
+<path d="M600 0H850a10 10 0 0 1 10 10V126a10 10 0 0 1-10 10H600z" fill="{PLACA}"/>
+<path d="M600 8V130" stroke="{PAPEL}" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="32" y="50" fill="{PRETO}" font-size="27" font-weight="700">{escape(nome)}</text>
+{linhas}
+<circle class="onda" cx="640" cy="45" r="6" fill="#4CC38A" opacity="0"/>
+<circle cx="640" cy="45" r="6" fill="#4CC38A"/>
+<text x="660" y="52" fill="{PAPEL}" font-size="20" font-weight="700">No ar</text>
+<path class="seta" d="M784 45h30M803 33l12 12-12 12" fill="none" stroke="{AMARELO}" stroke-width="5"/>
+<text x="632" y="102" fill="{AMARELO}" font-size="15">{escape(endereco)}</text>"""
+    return svg(860, 148, f"{nome}: {descricao}", estilo, corpo)
 
 
 def esteira():
@@ -143,6 +177,7 @@ def rodape():
 def gerar_pecas(repos):
     pecas = {
         "placa-sobre.svg": placa("Sobre mim"),
+        "placa-no-ar.svg": placa("Projetos no ar"),
         "placa-projetos.svg": placa("Projetos recentes"),
         "placa-tecnologias.svg": placa("Tecnologias"),
         "placa-contato.svg": placa("Contato"),
@@ -151,6 +186,8 @@ def gerar_pecas(repos):
         "esteira.svg": esteira(),
         "rodape.svg": rodape(),
     }
+    for i, (arquivo, nome, descricao, endereco) in enumerate(SITES):
+        pecas[f"site-{arquivo}.svg"] = cartao_site(nome, descricao, endereco, i)
     for i, repo in enumerate(repos, 1):
         pecas[f"cartao-{i}.svg"] = cartao(repo, i - 1)
     return pecas

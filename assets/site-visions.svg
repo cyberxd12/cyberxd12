@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" role="img" aria-labelledby="t">
+<title id="t">Visions: Leitor de código de barras e QR Code que funciona no navegador.</title>
+<style>
+text { font-family: "Segoe UI", system-ui, -apple-system, sans-serif }
+.onda { transform-box: fill-box; transform-origin: center; animation: onda 2.4s 0.8s ease-out infinite }
+.seta { animation: seta 2.4s 0.8s ease-in-out infinite }
+@keyframes onda { 0% { transform: scale(1); opacity: .8 } 70%, 100% { transform: scale(3); opacity: 0 } }
+@keyframes seta { 0%, 60%, 100% { transform: none } 30% { transform: translateX(8px) } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect width="860" height="136" rx="10" fill="#F4F1E8"/>
+<path d="M600 0H850a10 10 0 0 1 10 10V126a10 10 0 0 1-10 10H600z" fill="#26282B"/>
+<path d="M600 8V130" stroke="#F4F1E8" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="32" y="50" fill="#111111" font-size="27" font-weight="700">Visions</text>
+<text x="32" y="86" fill="#5C5A54" font-size="18">Leitor de código de barras e QR Code que funciona no</text><text x="32" y="111" fill="#5C5A54" font-size="18">navegador.</text>
+<circle class="onda" cx="640" cy="45" r="6" fill="#4CC38A" opacity="0"/>
+<circle cx="640" cy="45" r="6" fill="#4CC38A"/>
+<text x="660" y="52" fill="#F4F1E8" font-size="20" font-weight="700">No ar</text>
+<path class="seta" d="M784 45h30M803 33l12 12-12 12" fill="none" stroke="#FFC72C" stroke-width="5"/>
+<text x="632" y="102" fill="#FFC72C" font-size="15">vision-five-eta.vercel.app</text>
+</svg>

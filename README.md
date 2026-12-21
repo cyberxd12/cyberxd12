@@ -6,6 +6,12 @@ Estudo **Análise e Desenvolvimento de Sistemas** no SENAI e **Engenharia de Sof
 
 Busco uma vaga de **Desenvolvedor Back-end, estágio ou júnior**.
 
+<h3><img width="100%" src="assets/placa-no-ar.svg" alt="Projetos no ar"></h3>
+
+<a href="https://cyberxd12.github.io/portifolio/"><img width="100%" src="assets/site-portfolio.svg" alt="Portfólio: minha experiência, formação e projetos selecionados"></a>
+<a href="https://noter-ashy-five.vercel.app/"><img width="100%" src="assets/site-noter.svg" alt="NOTER: gestão de contas e planilhas, com relatórios em Excel e PDF e modo demonstração"></a>
+<a href="https://vision-five-eta.vercel.app/"><img width="100%" src="assets/site-visions.svg" alt="Visions: leitor de código de barras e QR Code que funciona no navegador"></a>
+
 <h3><img width="100%" src="assets/placa-projetos.svg" alt="Projetos recentes"></h3>
 
 <!-- PROJETOS:INICIO -->
