@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alerta de Bateria</string>
+    <string name="percent">%1$d%%</string>
+    <string name="plugged">Carregador conectado</string>
+    <string name="unplugged">Usando a bateria</string>
+    <string name="monitoring">Monitorar a bateria</string>
+    <string name="high_label">Avisar ao carregar até</string>
+    <string name="low_label">Avisar ao descarregar até</string>
+    <string name="sound">Som e vibração do aviso</string>
+    <string name="permission_needed">Permita as notificações nas configurações do Android para receber os avisos.</string>
+    <string name="channel_status">Monitoramento em andamento</string>
+    <string name="channel_alert">Avisos de bateria</string>
+    <string name="status_title">Bateria em %1$d%%</string>
+    <string name="status_text">Monitoramento ativo</string>
+    <string name="alert_high_title">Bateria chegou a %1$d%%</string>
+    <string name="alert_high_text">Você já pode tirar o carregador.</string>
+    <string name="alert_low_title">Bateria em %1$d%%</string>
+    <string name="alert_low_text">Hora de conectar o carregador.</string>
+</resources>
